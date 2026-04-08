@@ -1,0 +1,609 @@
+@import url('https://fonts.googleapis.com/css2?family=Zain:wght@700&display=swap');
+
+
+* {margin: 0;
+
+padding: 0;
+
+box-sizing: border-box;
+
+scroll-behavior: smooth;
+}
+Body {background-color:rgb(23, 68, 104);}
+
+
+header img {  width: 150px; }
+ 
+ header{
+    display: flex;
+
+justify-content: space-between;
+align-items: center;
+margin: 0.1rem auto 0.7rem;
+max-width: 1200px;
+ }
+
+
+ .مثال{
+    width: 13rem;
+    height: 6rem;
+ }
+ 
+ .navigation ul{
+    display: flex;
+list-style-type: none;
+gap: 5rem;
+font-size: 2rem;
+
+ }
+ .navigation a {
+    text-decoration: none;
+    color: rgb(2, 80, 101);
+ }
+
+  .navigation a:hover {
+    text-decoration: none;
+    color: rgb(0, 191, 255);
+ }
+
+ hr{ 
+    opacity: 70%;
+ }
+
+ .hero {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin: 5rem auto;
+max-width: 1200px;
+ }
+ .title {
+   font-size: 2rem;
+   color: rgb(242, 185, 52);
+ }
+ .neam {
+   font-size: 2.3rem;
+   margin-top: -2rem;
+   color: rgb(0, 136, 255);
+ }
+
+ .heroimgg{
+   display: flex;
+   gap: 5rem;
+   margin-top: 8rem;
+   background-color: rgb(4, 170, 196);
+   color: aliceblue;
+   border-radius: 24px;
+   text-decoration: none;
+   padding: 0.5rem 1.5rem ;
+   text-shadow: 0px 4px 4px rgba(0, 0n, 0, 0.5);
+   font-size: 1.5rem;
+   justify-content: center;
+ }
+ .heroarrow {
+   width: 39%;
+   margin-top: -4rem;
+   transform: translateX(13rem)scaleY(-1);
+   position: absolute;
+  
+ }
+
+
+
+
+
+
+
+
+/* --- تنسيق قسم المنح الدراسية (id="mm" / class=".monh") بناءً على الـ HTML المتوفر --- */
+
+/* 1. تنسيق القسم بالكامل: خلفية زرقاء فاتحة متدرجة هادئة */
+#mm {
+    /* الشرط: خلفية جميلة متدرجة كما في التصميم المطلوب */
+    background: linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%);
+    padding: 80px 20px;
+    direction: rtl; /* اتجاه من اليمين لليسار */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* خط مريح للعين */
+}
+
+.mm-container {
+    max-width: 900px; /* عرض محدد للحفاظ على الترتيب */
+    margin: 0 auto;
+}
+
+.mm-title {
+    text-align: center;
+    color: #1e3a8a; /* لون العنوان */
+    margin-bottom: 50px;
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.scholarship-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* مسافة بين البطاقات */
+}
+
+/* 2. تنسيق البطاقة البيضاء لتكون أفقية */
+.scholarship-card {
+    background: white;
+    border-radius: 20px;
+    padding: 20px 30px;
+    display: flex;
+    align-items: center; /* محاذاة العناصر رأسياً في الوسط */
+    justify-content: space-between; /* توزيع العناصر على الأطراف */
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+    border: 1px solid #e2e8f0;
+}
+
+.scholarship-card:hover {
+    transform: translateY(-5px) scale(1.02); /* انبثاق احترافي للبطاقة بالكامل */
+}
+
+/* 3. تنسيق العلم (الموجود على اليمين) */
+.country-flag {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* علم دائري */
+    object-fit: cover;
+    margin-left: 20px; /* مسافة من النص */
+    border: 2px solid #f1f5f9;
+}
+
+/* 4. تنسيق المحتوى النصي والزر (في الوسط) */
+.card-content {
+    flex: 1; /* يأخذ المساحة المتبقية */
+    margin: 0 20px; /* مسافات جانبية */
+    display: flex;
+    align-items: center; /* محاذاة النص والزر أفقياً */
+    text-align: right;
+}
+
+.card-content h2 {
+    font-size: 1.25rem;
+    color: #1e293b;
+    margin: 0 0 0 15px; /* مسافة من وصف المنحة */
+}
+
+.card-content p {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin: 0 15px 0 0; /* مسافة من العنوان */
+}
+
+/* تنسيق الزر داخل card-content ليكون أفقياً */
+.apply-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-left: auto; /* دفع الزر لأقصى يسار مساحة النص */
+    transition: background 0.3s ease;
+    transform: translateX(-6rem);
+}
+
+/* ألوان الأزرار حسب الحالة */
+.available .apply-btn {
+    background-color: #22c55e; /* أخضر للمتاحة */
+}
+
+.closed .apply-btn {
+    background-color: #ef9a9a; /* أحمر باهت للمغلقة */
+}
+
+/* الشرط: مؤشر الماوس ممنوع للمغلقة */
+.closed .apply-btn.disabled {
+    cursor: not-allowed;
+    opacity: 0.8;
+}
+
+/* 5. تنسيق أيقونة الصح والخطأ (على اليسار) */
+.status-icon {
+    font-size: 1.5rem;
+    margin-right: 20px; /* مسافة من النص */
+}
+
+/* الشرط: لون الصح اخضر */
+.check {
+    color: #22c55e;
+}
+
+/* لون الخطأ أحمر */
+.cross {
+    color: #ef4444;
+}
+
+
+
+
+
+
+
+
+
+/* التنسيقات الأساسية */
+* {
+    box-sizing: border-box;
+    font-family: 'Tajawal', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #edefd2;
+    padding: 50px;
+}
+
+/* 1. تنسيق المسارات العلوية */
+.tracks-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.track-card {
+    width: 450px;
+    height: 200px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* تأثير الماوس (Hover) للمسارات */
+.track-card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.track-foundation { background-color: #6a8dbb; } /* لون أزرق */
+.track-professional { background-color: #73a982; } /* لون أخضر */
+
+.track-info h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.track-info ul {
+    list-style: none;
+    padding: 0;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.track-image-placeholder {
+    width: 150px;
+    height: 150px;
+    border: 2px dashed rgba(255,255,255,0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-size: 14px;
+    border-radius: 10px;
+}
+
+/* 2. نص الحالة */
+.status-text {
+    text-align: right;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+/* 3. شبكة الكورسات السفلية */
+.courses-grid {
+    display: none;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.active-grid {
+    display: grid;
+}
+
+.course-card {
+    background: white;
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s ease;
+    border: 1px solid #eee;
+}
+
+.course-card:hover {
+    transform: translateY(-8px);
+    border-color: #2b4b8a;
+}
+
+.course-img-box {
+    height: 120px;
+    margin-bottom: 15px;
+    border: 1px dashed #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+    border-radius: 8px;
+}
+
+.course-card h3 {
+    font-size: 16px;
+    color: #222;
+    margin-bottom: 10px;
+    height: 40px;
+}
+.course-card p {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+    height: 50px;
+}
+
+.course-details {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.watch-btn {
+    background-color: #2b4b8a;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+    display: block;
+    transition: background 0.3s;
+}
+.watch-btn:hover {
+    background-color: #1a305e;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   1. التنسيق العام (Font & General)
+   ========================================= */
+/* يفضل استخدام خط Cairo أو Amiri من Google Fonts للحصول على مظهر احترافي */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap');
+
+
+
+/* =========================================
+   2. قسم فريقنا (Team Section)
+   ========================================= */
+.team-section {
+    padding: 60px 0;
+    direction:rtl; /* مسافة عمودية للقسم */
+}
+
+/* حاوية البطاقات (عمودية ومتمركزة) */
+.team-cards-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* تمركز البطاقات */
+    gap: 25px; /* مسافة بين البطاقات */
+    max-width: 600px; /* عرض أقصى للحاوية */
+    margin: 0 auto; /* تمركز الحاوية في الصفحة */
+    padding: 0 20px;
+}
+
+
+.team-card img {
+    transition:box-shadow 0.3s ease,transform 0.3s ease;
+}
+.team-card img:hover{
+    transform: scale(2.5);
+    box-shadow: 0 0 15px rgba(255,215,0,0.8), 0 0 30px rgba(255,215,0,0,5);
+}
+
+
+/* تنسيق بطاقة العضو */
+.team-card {
+    background-color: #ffffff; /* خلفية بيضاء للبطاقات كما في التصميم */
+    border-radius: 20px; /* حواف مستديرة كبيرة */
+    padding: 20px 25px;
+    display: flex;
+    align-items: center; /* محاذاة العناصر عمودياً */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* ظل ناعم للبطاقة */
+    width: 100%; /* تأخذ كامل عرض الحاوية */
+    border: 1px solid #e0e0e0; /* إطار خفيف جداً */
+}
+
+/* صورة العضو */
+.team-card img {
+    width: 80px; /* حجم الصورة */
+    height: 80px;
+    border-radius: 50%; /* دائرية تماماً */
+    object-fit: cover; /* لضمان عدم تشوه الصورة */
+    margin-right: 25px; /* مسافة بين الصورة والنص */
+    border-width: 4px; /* سمك الإطار الملون */
+    border-style: solid;
+}
+
+/* الألوان المحددة لإطارات الصور */
+.card-green img { border-color: #00C8FF; } /* المهندس غسان عامر - سماوي فاتح */
+.card-yellow img { border-color: #FF9F1C; } /* الدكتورة فاطمة - برتقالي/ذهبي*/
+.card-blue img { border-color: #007BFF; } /* المهندس حسين الزيدي - أزرق متوسط */
+
+/* تفاصيل البطاقة (النص) */
+.card-details {
+    flex: 1; /* تأخذ المساحة المتبقية */
+}
+
+/* اسم العضو (تكبير الخط) */
+.card-details h3 {
+    font-size: 24px; /* حجم خط كبير وبارز */
+    color: #333;
+    margin: 0 0 5px 0;
+    font-weight: 700;
+}
+
+/* وظيفة العضو (تكبير الخط) */
+.card-details p {
+    font-size: 18px; /* حجم خط متوسط */
+    color: #555;
+    margin: 0;
+    font-weight: 400;
+}
+
+/* =========================================
+   3. قسم التواصل (Contact Section)
+   ========================================= */
+.contact-section {
+    text-align: center;
+    direction: rtl; /* تمركز كل المحتوى */
+    padding: 40px 0 60px 0;
+}
+
+/* عنوان القسم (للتواصل مع الفريق...) */
+.contact-section h2 {
+    font-size: 32px; /* حجم خط كبير جداً وبارز */
+    color: #0d47a1; /* لون أزرق غامق للعنوان */
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+/* حاوية أيقونات التواصل */
+.contact-icons-container {
+    display: flex;
+    gap: 30px; /* مسافة بين الأيقونات */
+    justify-content: center; /* تمركز الأيقونات أفقياً */
+    flex-wrap: wrap; /* للسماح بالانتقال للسطر التالي على الشاشات الصغيرة */
+    padding: 0 20px;
+}
+
+/* عنصر التواصل (أيقونة + زر) */
+.contact-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* تمركز عمودي */
+    gap: 15px; /* مسافة بين الأيقونة والزر */
+}
+
+/* غلاف الأيقونة (الدائري الملون) */
+.icon-wrapper {
+    width: 70px; /* حجم الأيقونة */
+    height: 70px;
+    border-radius: 50%; /* دائرية تماماً */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px; /* حجم الرمز (Font Awesome) */
+    color: #ffffff; /* لون الرمز أبيض */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* ظل للأيقونة */
+    cursor: pointer;
+    transition: transform 0.3s ease; /* تأثير انتقال سلس للتكبير */
+}
+
+/* الألوان الرسمية لكل منصة (باستخدام اللون الأساسي كخلفية) */
+.icon-twitter { background-color: #1DA1F2; }
+.icon-messenger { background-color: #0084FF; }
+.icon-telegram { background-color: #0088CC; }
+.icon-whatsapp { background-color: #25D366; }
+/* زر "اضغط هنا" البيضاوي */
+.click-here-btn {
+    background-color: #ffffff; /* خلفية بيضاء للزر كما في التصميم */
+    color: #333333;
+    border: none;
+    border-radius: 50px; /* حواف مستديرة تماماً كبيضاوي */
+    padding: 8px 18px;
+    font-size: 16px; /* حجم خط متوسط */
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15); /* ظل ناعم */
+    transition: transform 0.3s ease; /* تأثير انتقال سلس للتكبير */
+    font-family: 'Cairo', sans-serif;
+    text-decoration: none;
+
+}
+
+/* =========================================
+   4. تأثيرات التحويم (Hover Effects)
+   ========================================= */
+/* تكبير الأيقونات دائرية الشكل عند تحويم الماوس */
+.icon-wrapper {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    box-shadow: 0.4px 5px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: transform 0.3s ease;}
+
+    .contact-img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .icon-wrapper:hover{
+        transform: scale(1.15);
+    }
+    
+    
+
+
+/* تكبير أزرار "اضغط هنا" البيضاوية عند تحويم الماوس */
+.click-here-btn:hover {
+    transform: scale(1.1); /* تكبير بنسبة 10% */
+}
+
+/* =========================================
+   5. تنسيق متجاوب (Mobile Responsive)
+   ========================================= */
+@media (max-width: 600px) {
+    .team-details-container { max-width: 100%; }
+    .team-card { padding: 15px 20px; }
+    .card-details h3 { font-size: 20px; }
+    .card-details p { font-size: 16px; }
+    .contact-section h2 { font-size: 26px; }
+    .social-links-container { gap: 20px; }
+    .social-icon { width: 60px; height: 60px; font-size: 30px; }
+    .click-here-btn { font-size: 14px; padding: 6px 14px; }
+}
