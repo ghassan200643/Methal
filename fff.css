@@ -56,14 +56,20 @@ justify-content: space-between;
 align-items: center;
 margin: 5rem auto;
 max-width: 1200px;
+flex-direction: row-reverse;
  }
+
+ .herobtns ul {
+    list-style: none;
+} 
+
  .title {
    font-size: 2rem;
    color: rgb(242, 185, 52);
  }
  .neam {
    font-size: 2.3rem;
-   margin-top: -2rem;
+   margin-bottom: ;
    color: rgb(0, 136, 255);
  }
 
@@ -80,18 +86,6 @@ max-width: 1200px;
    font-size: 1.5rem;
    justify-content: center;
  }
- .heroarrow {
-   width: 39%;
-   margin-top: -4rem;
-   transform: translateX(13rem)scaleY(-1);
-   position: absolute;
-  
- }
-
-
-
-
-
 
 
 
@@ -606,4 +600,32 @@ body {
     .social-links-container { gap: 20px; }
     .social-icon { width: 60px; height: 60px; font-size: 30px; }
     .click-here-btn { font-size: 14px; padding: 6px 14px; }
+}
+
+/* =========================================
+   === أكواد التجاوب مع شاشات الموبايل والآيباد ===
+   ========================================= */
+@media (max-width: 1024px) {
+  body { padding: 10px; }
+  header { flex-direction: column; gap: 15px; }
+  header img { width: 120px; }
+  .navigation ul { gap: 1rem; font-size: 1.2rem; flex-wrap: wrap; justify-content: center; }
+  .hero { flex-direction: column; text-align: center; margin: 2rem auto; }
+  .heroimgg { margin-top: 2rem; font-size: 1.2rem; }
+  .heroarrow { display: none; }
+  #mm { padding: 40px 10px; }
+  .scholarship-card { flex-direction: column; text-align: center; padding: 15px; }
+  .country-flag { margin-left: 0; margin-bottom: 15px; }
+  .card-content { flex-direction: column; margin: 0; text-align: center; }
+  .card-content h2, .card-content p { margin: 5px 0; }
+  .apply-btn { transform: none; margin: 15px auto 0; }
+  .status-icon { margin-right: 0; margin-top: 15px; }
+  .tracks-container { flex-direction: column; align-items: center; }
+  .track-card { width: 100%; max-width: 350px; height: auto; flex-direction: column; text-align: center; }
+  .track-image-placeholder { margin-top: 15px; }
+  .courses-grid { grid-template-columns: 1fr; }
+  .team-card { flex-direction: column; text-align: center; padding: 15px; }
+  .team-card img { margin-right: 0; margin-bottom: 15px; }
+  .contact-icons-container { gap: 15px; }
+  .icon-wrapper { width: 50px; height: 50px; font-size: 25px; }
 }
